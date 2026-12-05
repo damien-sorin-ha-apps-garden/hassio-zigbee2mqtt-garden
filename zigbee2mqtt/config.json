@@ -61,7 +61,7 @@
       "log": false
     },
     "mqtt": {
-      "base_topic": "zigbee2mqtt-main"
+      "base_topic": "zigbee2mqtt-garden"
     },
     "serial": {}
   },
